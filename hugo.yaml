@@ -1,6 +1,10 @@
 baseURL: "https://docs.pachyderm.com"
 title: Pachyderm's Docs
 
+caches:
+  images:
+    dir: :cacheDir/images
+
 enableGitInfo: true 
 enableEmoji: true 
 enableRobotsTXT: true 
